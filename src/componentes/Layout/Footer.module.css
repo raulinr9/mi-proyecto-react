@@ -1,0 +1,46 @@
+/* src/componentes/Layout/Footer.module.css */
+.footerContainer {
+  background-color: #1e293b;
+  color: #f8fafc;
+  padding: 40px 20px;
+  margin-top: 50px;
+}
+
+.companyInfo {
+  text-align: center;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #334155;
+  padding-bottom: 20px;
+}
+
+.teamTitle {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.teamGrid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.personCard {
+  background-color: #334155;
+  padding: 15px;
+  border-radius: 8px;
+  width: 200px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.personCard h4 {
+  margin: 10px 0 5px 0;
+  color: #fbbf24; /* Color dorado para resaltar */
+}
+
+.personCard p {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nombre": "Auriculares Gamer Pro",
+    "precio": 4500,
+    "categoria": "audio",
+    "imagen": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+  },
+  {
+    "id": 2,
+    "nombre": "Teclado Mecánico RGB",
+    "precio": 8200,
+    "categoria": "perifericos",
+    "imagen": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=500"
+  },
+  {
+    "id": 3,
+    "nombre": "Mouse Óptico Inalámbrico",
+    "precio": 2100,
+    "categoria": "perifericos",
+    "imagen": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=500"
+  }
+]
